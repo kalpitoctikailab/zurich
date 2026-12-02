@@ -43,3 +43,8 @@ next-env.d.ts
 # (app/lib/brochureManifest.json tracks the file listing so the site still builds)
 /public/portfolio-brochures/
 config.bat
+
+# secrets
+.env
+.env.local
+.env.production
